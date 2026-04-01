@@ -28,7 +28,7 @@ Fokus project ini adalah praktik deploy model machine learning ke web menggunaka
 - Menjalankan model NLP sederhana langsung di browser.
 - Memahami alur dari model `.h5` ke format TensorFlow.js.
 
-## 2) submission-analisis-sentimental-deep-learning
+## 2) submission-analisis-sentimental-deep-learning ⭐⭐⭐⭐⭐
 
 Project submission deep learning untuk analisis sentimen ulasan aplikasi LinkedIn.
 
@@ -42,7 +42,7 @@ Project submission deep learning untuk analisis sentimen ulasan aplikasi LinkedI
 
 - Melakukan preprocessing teks, training model deep learning, dan evaluasi performa pada data ulasan.
 
-## 3) submission-membangun-proyek-machine-learning
+## 3) submission-membangun-proyek-machine-learning ⭐⭐⭐⭐
 
 Project submission akhir machine learning yang mencakup dua jalur: clustering dan klasifikasi.
 
