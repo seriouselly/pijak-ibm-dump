@@ -1,4 +1,4 @@
-# Rangkuman Project - pijak-ibm-dump
+# Rangkuman Project Pijak in collaboration with IBM SkillsBuild
 
 Repository ini berisi beberapa project pembelajaran machine learning dan deep learning, terutama untuk analisis sentimen, klasifikasi, clustering, dan deployment model menggunakan TensorFlow.js.
 
