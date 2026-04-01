@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tensorflow.js: Sentiment Analysis Demo</title>
+    <link href="/starter/assets/styles/style.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Sofia"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Oswald"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Pontano Sans"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+  </head>
+  <body style="margin:0;">
+    <div class = "header">
+      <img alt="Tensorflow Logo" src="/starter/assets/images/logo.png" width="50"></img>
+    </div>
+   
+    <div class = "main">
+    <div class="container">
+      <img alt="Tensorflow Logo" src="/starter/assets/images/tensorflow_logo.webp" width="100" height="200"></img>
+      <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&amp;lang=en" />
+      <link href='https://fonts.googleapis.com/css?family=Archivo Narrow' rel='stylesheet'>
+     
+      <h1>Tensorflow.js</h1>
+      <h2>Sentiment Analysis Demo</h2>
+     
+      <h3>
+      <p>
+        This example demonstrated loading a pre-trained model and using it in the browser. This model is trained to
+        predict the sentiment of a short restaurant review (as a score between 0 and 1). The training is done server side
+        using Python and then converted into a TensorFlow.js model.
+      </p>
+      <p>
+        The model is trained using YELP reviews that have been truncated to a maximum of 20 words, only the
+        2000 most used words in the reviews are used. You can experiment with the model on this page
+      </p>
+      </h3>
+     
+    </div>
+    </div>
+   
+    <div class="container">
+ 
+    <div class = "demo">
+      <h1>Thank you for your visit!</h1>
+      <h2>We are committed to providing our customers with a fantastic experience, and your feedback helps us make that possible.</h2>
+      <br><br>
+      <div id="loaderlabel"><h2>Loading Model...</h2></div>
+      <div id="loader"> </div>  
+      <div style="display:none;" id="mainAPP">
+      <label for="input">How was your dinner? </label><br><br>
+      <input placeholder="Try: 'The salad is fresh and delicious" id="input">
+      <button class="button" style="vertical-align:middle"><span>Post Review </span></button>
+      <p></p>
+    </div>    
+    </div>  
+    </div>
+    <script src="/starter/script.js"></script>
+  </body>
+</html>
